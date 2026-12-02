@@ -7,4 +7,4 @@ Extract all files into one folder. Open index.html in a browser. Google Maps nee
 The sample administrator account is admin with password GreenWave1. Change the signal feed, then view the audit log. Settings stay in this browser.
 
 ## Live site
-Enter the published GitHub Pages URL here after deployment.
+(https://huzaifa-siddiqi.github.io/GreenWave/)
