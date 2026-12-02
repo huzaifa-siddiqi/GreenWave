@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GreenWave | Route guidance</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="map.js"></script>
+  <script defer src="signals.js"></script>
+  <script defer src="guidance.js"></script>
+  <script defer src="storage.js"></script>
+  <script defer src="ui.js"></script>
+</head>
+<body>
+  <header>GreenWave</header>
+  <main>
+    <h1 id="title" tabindex="-1">Plan a route</h1>
+    <div class="layout">
+      <section class="panel" aria-labelledby="title">
+        <div id="details"></div>
+        <figure id="map"><img src="route.svg" alt="Illustrative road layout"><figcaption>Illustrative route · sample data</figcaption></figure>
+      </section>
+      <aside><h2>Actions</h2><div id="actions"></div><p id="notice" role="status"></p></aside>
+    </div>
+  </main>
+</body>
+</html>
